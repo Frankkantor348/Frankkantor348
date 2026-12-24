@@ -1,229 +1,110 @@
 # Franklin Lorenzo Gutiérrez Cantor
 
-**Full Stack Developer** · .NET · Angular · Flutter
+**Full Stack Backend · VML** · .NET · Express · Angular · Flutter
 
-Bogotá, Colombia · flgutierrezkantor@gmail.com · [github.com/Frankkantor348](https://github.com/Frankkantor348)
-Portafolio https://portafolio-franklin.flgutierrezkantor.workers.dev 
+Bogotá, Colombia · UTC−5 · flgutierrezkantor@gmail.com  
+[Portafolio](https://portafolio-franklin.flgutierrezkantor.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/franklin-l-guti%C3%A9rrez-cantor-a2739b3b1)
 
-<!-- LinkedIn: if you have a profile, add the link above separated by · / si tienes perfil, añade el enlace arriba separado por · -->
-
-Full stack developer with 2+ years building web and mobile applications, focused on microservices
-architecture, continuous integration and automation. I currently build and maintain an institutional
-system at the National Police of Colombia (Bogotá).
+Full Stack Backend developer at VML (WPP). Software Development Technologist (SENA, 2024) and Software Engineering student. I build APIs and clients with .NET, Express (Node.js), Angular, and Flutter: microservices, relational and NoSQL databases, Docker, and CI/CD.
 
 ---
 
 ## Featured project · JobsHunterBot
 
-A job-hunting bot that runs unattended on GitHub Actions —no server, no machine left switched on—
-and pings me on Telegram whenever a posting matches my profile.
+A job-alert bot that runs on GitHub Actions and pings Telegram when a posting matches my stack.
 
-**What it does, with numbers measured on real runs**
+- Integrates **10 public sources** and filters by stack, location, and **7-day** freshness.
+- A real run discarded **363** matches as stale.
+- Idempotency without a database: sent history lives in the Actions cache.
+- Never submits an application on its own: a human reviews and decides.
 
-| Metric | Value |
-| --- | --- |
-| Job sources integrated | 10 public APIs (Get on Board, Adzuna, Jobicy, Himalayas, Working Nomads, RemoteOK, Arbeitnow, Trudvsem…) |
-| Offers analysed per run | ~1,600 |
-| Matches for my stack | ~220 after filtering freshness, technologies and location |
-| Stale postings discarded | 364 per run (7-day freshness window) |
-| Alerts delivered | 10 per run, twice a day |
-| Delivery failures | 0 |
-| Run duration | ~90 seconds |
+*The repository is private because it contains personal data. I can walk through it during a hiring process.*
 
-**Engineering decisions behind it**
+## Other projects
 
-- **Idempotency without a database**: the history of what has already been sent lives in a JSON file
-  preserved between runs by the GitHub Actions cache, so the same posting never reaches me twice.
-- **Normalising 10 different schemas** into one model: epoch dates (seconds and milliseconds), ISO
-  dates and date-only values; heterogeneous location fields; dirty HTML descriptions; Cyrillic
-  titles.
-- **Priority engine**: every posting is classified by country bucket and geography, with per-bucket
-  quotas and a guaranteed alert for each country I care about.
-- **Resilience**: each source is isolated, so when one fails or blocks the runner's IP the bot keeps
-  going. It retries with backoff on 429/503 and trips a circuit breaker when the AI quota runs out.
-  The alert goes out anyway: graceful degradation, never a lost run.
-- **AI layer over the Gemini REST API (no SDK)**: automatic discovery of the available model, a
-  prompt with strict rules —no inventing experience; respect the real levels declared in my CV— and
-  tolerant parsing of malformed answers.
-- **Careful delivery**: HTML-escaped messages and explicit handling of Telegram's 4,096-character
-  limit, trimming by priority so the link to the posting is never lost.
-- **Security and judgement**: credentials stored as Actions secrets, `.env` kept out of version
-  control, API keys always in headers and never in URLs, and no application is ever sent without a
-  human reviewing it.
+- **TesoroApp** — C2C marketplace for Colombia. .NET 9 API (Clean Architecture, CQRS/MediatR, PostgreSQL) and Flutter app. Live API: https://tesoro-api.onrender.com/health · repositories private.
+- **CodeCraft** — gamified coding tutor with a custom Dart parser, AST, and interpreter. Private repository.
+- **Market Pulse Bot** — Telegram alerts from 12-month highs. The bot does not trade. Private repository.
 
-*The repository is private because it contains my personal data; I am happy to walk through it or
-grant access during a hiring process.*
-
----
+Public samples: [VML-Prueba](https://github.com/Frankkantor348/VML-Prueba) (.NET, Angular, Flutter) · [Edutech](https://github.com/Frankkantor348/Edutech) · [sirtm_bogota](https://github.com/Frankkantor348/sirtm_bogota).
 
 ## Stack
 
-- **Backend**: C# / .NET Core, ASP.NET Core, CQRS, REST APIs, Entity Framework
-- **Frontend**: Angular, TypeScript, JavaScript, Razor
-- **Mobile**: Flutter / Dart (iOS and Android)
-- **Databases**: SQL Server (data modelling and query tuning), PostgreSQL, Firebase, SQLite
-- **Architecture and messaging**: microservices, Clean Architecture, RabbitMQ, Kafka
-- **DevOps**: GitHub Actions, GitLab CI, Azure DevOps, Azure, Render, Docker and Docker Compose (intermediate)
-- **Security**: JWT, RBAC, vulnerability analysis (personal training)
-- **Tooling**: Git, Swagger/OpenAPI, Postman, Visual Studio, VS Code
+- **Backend:** C# / .NET Core, ASP.NET Core, Express, Node.js, CQRS, REST APIs
+- **Frontend:** Angular, TypeScript, JavaScript, Razor
+- **Mobile:** Flutter / Dart
+- **Databases:** SQL Server, PostgreSQL, Firebase
+- **DevOps:** Docker, GitHub Actions, Azure, Render, CI/CD, Git
+- **Security:** JWT, OAuth, OWASP-minded API hardening, secrets management
 
 ## Experience
 
-**Full Stack Developer / Microservices Architect** — National Police of Colombia, Bogotá · *present*
+**Full Stack Backend Developer** — VML, Bogotá · *Oct 2026 – present*
 
-- Designed and implemented a microservices architecture for an institutional system, improving
-  scalability by **40 %**.
-- Built the Angular front end and the .NET back end using the CQRS pattern, deploying the services in
-  Docker containers.
-- Tuned high-performance SQL Server queries.
-- Implemented JWT authentication and role-based access control (RBAC).
-- Coordinated continuous integration with GitHub Actions and documented the APIs with Swagger.
+- Full stack work with a backend focus: .NET and Express (Node.js).
+- Angular web clients and Flutter mobile apps.
+- REST APIs and integrations in a global WPP agency.
 
-**Mobile Developer — Flutter** — personal projects · *present*
+**Full Stack Developer** — National Police of Colombia, Bogotá · *Sep 2024 – Jul 2026*
 
-- Cross-platform application (iOS/Android) built with Dart and Flutter for the local retail sector.
-- Integrated with a microservices back end over REST and WebSockets.
-- Local storage with SQLite and synchronisation against a remote database.
+- Microservices and REST APIs with .NET and ASP.NET Core for an institutional system.
+- Modular Angular interfaces integrated with RESTful endpoints.
+- Schema design and optimization in SQL Server and PostgreSQL.
+- JWT, Swagger, Postman, Docker, and CI/CD pipelines.
 
-## Projects
+**Mobile Developer — Flutter** — Corporación Universitaria Iberoamericana · *Nov 2024 – 2026*
 
-- **EduTech Platform** — course and grading management platform for educational institutions.
-  Angular, .NET, SQL Server, JWT.
-- **VecinoApp** — mobile app connecting small local shops with neighbours through geolocation and
-  reviews. Flutter, .NET 8, SQL Server, microservices.
-- **Authentication service** — centralised authentication and authorisation for several enterprise
-  applications. JWT, Docker.
+- Cross-platform Android/iOS apps with Dart and Flutter under Clean Architecture.
+- REST APIs, authentication, and Firebase sync.
 
 ## Education and languages
 
 - **Software Development Technology** — SENA, 2024
 - **Software Engineering** — Universidad Iberoamericana, in progress
-- Spanish (native) · **English A2** (technical reading, actively improving) · **Russian B1**
-
-## How I work
-
-I automate the repetitive work before anyone asks, I write down every technical decision, and I
-prefer a system that fails in a controlled way and tells me about it over one that looks perfect and
-breaks silently. Everything I publish runs with continuous integration from the first commit.
+- Spanish (native) · English A2 (technical reading, improving) · Russian B1
 
 ---
 
 ## Español
 
-**Full Stack Developer** · .NET · Angular · Flutter
+**Full Stack Backend · VML** · .NET · Express · Angular · Flutter
 
-Bogotá, Colombia · flgutierrezkantor@gmail.com · [github.com/Frankkantor348](https://github.com/Frankkantor348)
+Bogotá, Colombia · [Portafolio](https://portafolio-franklin.flgutierrezkantor.workers.dev/)
 
-Desarrollador full stack con más de 2 años construyendo aplicaciones web y móviles, con foco en
-arquitectura de microservicios, integración continua y automatización. Actualmente desarrollo y
-mantengo un sistema institucional en la Policía Nacional (Bogotá).
+Full Stack Backend en VML (WPP). Tecnólogo en Desarrollo de Software (SENA, 2024) e Ingeniería de Software en curso.
 
 ### Proyecto destacado · JobsHunterBot
 
-Bot de búsqueda de empleo que corre solo en GitHub Actions —sin servidor propio y sin tener el equipo
-encendido— y me avisa por Telegram cuando aparece una oferta que encaja con mi perfil.
+Bot de alertas de empleo en GitHub Actions + Telegram. Integra **10 fuentes**, filtra vigencia de **7 días** y, en una corrida real, descartó **363** coincidencias por antigüedad. No envía postulaciones solo. Repositorio privado (datos personales).
 
-**Qué hace, con números medidos en ejecuciones reales**
+### Otros proyectos
 
-| Dato | Valor |
-| --- | --- |
-| Fuentes integradas | 10 APIs públicas (Get on Board, Adzuna, Jobicy, Himalayas, Working Nomads, RemoteOK, Arbeitnow, Trudvsem…) |
-| Ofertas analizadas por ejecución | ~1.600 |
-| Coincidencias con mi stack | ~220 después de filtrar vigencia, tecnologías y ubicación |
-| Descartadas por antigüedad | 364 por ejecución (ventana de 7 días) |
-| Alertas entregadas | 10 por ejecución, dos veces al día |
-| Fallos de entrega | 0 |
-| Duración de una ejecución | ~90 segundos |
-
-**Decisiones de ingeniería que resuelve**
-
-- **Idempotencia sin base de datos**: el historial de lo ya enviado vive en un JSON que se conserva
-  entre ejecuciones con la caché de GitHub Actions, así que nunca me llega la misma oferta dos veces.
-- **Normalización de 10 esquemas distintos** a un modelo único: fechas en epoch (segundos y
-  milisegundos), ISO y fechas sin hora; ubicaciones heterogéneas; descripciones en HTML sucio;
-  títulos en cirílico.
-- **Motor de prioridad**: cada oferta se clasifica por frente y país, con cupos por frente y una
-  alerta garantizada por cada país que me interesa.
-- **Resiliencia**: cada fuente está aislada, de modo que si una falla o bloquea la IP del runner el
-  bot continúa con las demás. Incluye reintentos con espera creciente ante 429/503 y un
-  cortacircuitos cuando se agota la cuota de la IA. La alerta se entrega igual: degradación elegante,
-  ninguna ejecución perdida.
-- **Capa de IA sobre la API REST de Gemini (sin SDK)**: descubrimiento automático del modelo
-  disponible, prompt con reglas estrictas —prohibido inventar experiencia; respetar los niveles
-  reales declarados en mi CV— y análisis tolerante a respuestas con formato roto.
-- **Entrega cuidada**: mensajes en HTML escapado y control explícito del límite de 4.096 caracteres
-  de Telegram, con recorte por prioridad para no perder nunca el enlace de la oferta.
-- **Seguridad y criterio**: credenciales como *secrets* de Actions, `.env` fuera del control de
-  versiones, claves siempre en cabeceras y nunca en la URL, y ninguna postulación se envía sin
-  revisión humana.
-
-*El repositorio es privado porque contiene mis datos personales; puedo mostrarlo o compartir acceso
-durante un proceso de selección.*
-
-### Stack
-
-- **Backend**: C# / .NET Core, ASP.NET Core, CQRS, APIs REST, Entity Framework
-- **Frontend**: Angular, TypeScript, JavaScript, Razor
-- **Móvil**: Flutter / Dart (iOS y Android)
-- **Bases de datos**: SQL Server (modelado y optimización de consultas), PostgreSQL, Firebase, SQLite
-- **Arquitectura y mensajería**: microservicios, Clean Architecture, RabbitMQ, Kafka
-- **DevOps**: GitHub Actions, GitLab CI, Azure DevOps, Azure, Render, Docker y Docker Compose (nivel intermedio)
-- **Seguridad**: JWT, RBAC, análisis de vulnerabilidades (formación personal)
-- **Herramientas**: Git, Swagger/OpenAPI, Postman, Visual Studio, VS Code
+- **TesoroApp** — marketplace C2C. API .NET 9 + Flutter. Health: https://tesoro-api.onrender.com/health · repos privados.
+- **CodeCraft** — tutor gamificado con parser, AST e intérprete propios en Dart. Repo privado.
+- **Market Pulse Bot** — alertas financieras por Telegram. El bot no opera. Repo privado.
 
 ### Experiencia
 
-**Desarrollador Full Stack / Arquitecto de Microservicios** — Policía Nacional, Bogotá · *actualidad*
-
-- Diseñé e implementé una arquitectura de microservicios para un sistema institucional, mejorando la
-  escalabilidad en un **40 %**.
-- Desarrollé el frontend en Angular y el backend en .NET con patrón CQRS, desplegando los servicios en
-  contenedores Docker.
-- Optimicé consultas de alto rendimiento en SQL Server.
-- Implementé autenticación con JWT y control de acceso basado en roles (RBAC).
-- Coordiné la integración continua con GitHub Actions y documenté las APIs con Swagger.
-
-**Desarrollador Mobile — Flutter** — proyectos personales · *actualidad*
-
-- Aplicación multiplataforma (iOS/Android) con Dart y Flutter para el sector comercial local.
-- Integración con un backend de microservicios mediante REST y WebSockets.
-- Almacenamiento local con SQLite y sincronización con base de datos remota.
-
-### Proyectos
-
-- **EduTech Platform** — plataforma de gestión de cursos y calificaciones para instituciones
-  educativas. Angular, .NET, SQL Server, JWT.
-- **VecinoApp** — app móvil que conecta pequeños comercios con vecinos mediante geolocalización y
-  reseñas. Flutter, .NET 8, SQL Server, microservicios.
-- **Servicio de autenticación** — autenticación y autorización centralizada para varias aplicaciones
-  empresariales. JWT, Docker.
+**Full Stack Backend** — VML · *oct 2026 – actualidad*  
+**Full Stack** — Policía Nacional · *sep 2024 – jul 2026*  
+**Mobile Flutter** — Iberoamericana · *nov 2024 – 2026*
 
 ### Educación e idiomas
 
-- **Tecnología en Desarrollo de Software** — SENA, 2024
-- **Ingeniería de Software** — Universidad Iberoamericana, en curso
-- Español nativo · **Inglés A2** (lectura técnica, en mejora continua) · **Ruso B1**
-
-### Cómo trabajo
-
-Automatizo lo repetitivo antes de que me lo pidan, dejo por escrito cada decisión técnica y prefiero
-un sistema que falle de forma controlada y avise a uno que parezca perfecto y se caiga en silencio.
-Todo lo que publico corre con integración continua desde el primer commit.
+- Tecnología en Desarrollo de Software — SENA, 2024
+- Ingeniería de Software — Universidad Iberoamericana, en curso
+- Español nativo · inglés A2 (lectura técnica) · ruso B1
 
 ---
 
 ## Русский
 
-**Fullstack-разработчик** (.NET · Angular · Flutter) из Боготы, Колумбия. Более 2 лет опыта в веб- и
-мобильной разработке: микросервисы, CI/CD и автоматизация. Сейчас развиваю и поддерживаю
-внутреннюю систему в Национальной полиции Колумбии (Богота).
+**Full Stack Backend · VML** (.NET · Express · Angular · Flutter), Богота, Колумбия.
 
-**Проект — JobsHunterBot**: бот поиска работы, который работает без сервера в GitHub Actions и
-присылает подходящие вакансии в Telegram. Интегрирует **10 открытых API**, приводит 10 разных схем
-к одной модели, анализирует ~1.600 вакансий за запуск, отбрасывает 364 устаревших объявления
-(окно 7 дней) и отправляет 10 уведомлений два раза в день без сбоев примерно за 90 секунд.
-Идемпотентность без базы данных, изоляция источников, повторные попытки при 429/503 и
-предохранитель при исчерпании квоты ИИ: уведомление приходит всегда.
+Сейчас работаю Full Stack Backend в VML (WPP). Технолог SENA (2024), программная инженерия — в процессе.
 
-Стек: C#/.NET Core, Angular, Flutter/Dart, SQL Server, PostgreSQL, RabbitMQ, Kafka, Docker,
-GitHub Actions, Azure. Языки: испанский (родной), английский (A2), русский (B1).
+**JobsHunterBot** — бот вакансий на GitHub Actions + Telegram: 10 источников, окно 7 дней, 363 устаревших совпадения отброшены в реальном запуске. Репозиторий приватный.
+
+Опыт: VML (окт 2026 — н.в.) · Национальная полиция (сен 2024 — июл 2026) · Flutter в Iberoamericana (ноя 2024 — 2026).
+
+Языки: испанский (родной), английский (A2), русский (B1).
