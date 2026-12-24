@@ -45,9 +45,10 @@ Public samples: [VML-Prueba](https://github.com/Frankkantor348/VML-Prueba) (.NET
 - Angular web clients and Flutter mobile apps.
 - REST APIs and integrations in a global WPP agency.
 
-**Full Stack Developer** — National Police of Colombia, Bogotá · *Sep 2024 – Jul 2026*
+**Full Stack Developer** — National Police of Colombia, Bogotá · *Sep 2024 – Dec 2026*
 
 - Microservices and REST APIs with .NET and ASP.NET Core for an institutional system.
+- Closed and delivered the institutional project in December 2026.
 - Modular Angular interfaces integrated with RESTful endpoints.
 - Schema design and optimization in SQL Server and PostgreSQL.
 - JWT, Swagger, Postman, Docker, and CI/CD pipelines.
@@ -86,7 +87,7 @@ Bot de alertas de empleo en GitHub Actions + Telegram. Integra **10 fuentes**, f
 ### Experiencia
 
 **Full Stack Backend** — VML · *oct 2026 – actualidad*  
-**Full Stack** — Policía Nacional · *sep 2024 – jul 2026*  
+**Full Stack** — Policía Nacional · *sep 2024 – dic 2026* (proyecto entregado)  
 **Mobile Flutter** — Iberoamericana · *nov 2024 – 2026*
 
 ### Educación e idiomas
@@ -105,6 +106,6 @@ Bot de alertas de empleo en GitHub Actions + Telegram. Integra **10 fuentes**, f
 
 **JobsHunterBot** — бот вакансий на GitHub Actions + Telegram: 10 источников, окно 7 дней, 363 устаревших совпадения отброшены в реальном запуске. Репозиторий приватный.
 
-Опыт: VML (окт 2026 — н.в.) · Национальная полиция (сен 2024 — июл 2026) · Flutter в Iberoamericana (ноя 2024 — 2026).
+Опыт: VML (окт 2026 — н.в.) · Национальная полиция (сен 2024 — дек 2026, проект сдан) · Flutter в Iberoamericana (ноя 2024 — 2026).
 
 Языки: испанский (родной), английский (A2), русский (B1).
