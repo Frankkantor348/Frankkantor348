@@ -49,6 +49,7 @@ Public samples: [VML-Prueba](https://github.com/Frankkantor348/VML-Prueba) (.NET
 
 - Microservices and REST APIs with .NET and ASP.NET Core for an institutional system.
 - Closed and delivered the institutional project in December 2026.
+- Mobile app **SIPRO PONAL** (beta) on Google Play: https://play.google.com/store/apps/details?id=com.policia.sipro.appmovil
 - Modular Angular interfaces integrated with RESTful endpoints.
 - Schema design and optimization in SQL Server and PostgreSQL.
 - JWT, Swagger, Postman, Docker, and CI/CD pipelines.
@@ -88,6 +89,8 @@ Bot de alertas de empleo en GitHub Actions + Telegram. Integra **10 fuentes**, f
 
 **Full Stack Backend** — VML · *oct 2026 – actualidad*  
 **Full Stack** — Policía Nacional · *sep 2024 – dic 2026* (proyecto entregado)  
+App móvil SIPRO PONAL (beta): https://play.google.com/store/apps/details?id=com.policia.sipro.appmovil  
+
 **Mobile Flutter** — Iberoamericana · *nov 2024 – 2026*
 
 ### Educación e idiomas
@@ -107,5 +110,7 @@ Bot de alertas de empleo en GitHub Actions + Telegram. Integra **10 fuentes**, f
 **JobsHunterBot** — бот вакансий на GitHub Actions + Telegram: 10 источников, окно 7 дней, 363 устаревших совпадения отброшены в реальном запуске. Репозиторий приватный.
 
 Опыт: VML (окт 2026 — н.в.) · Национальная полиция (сен 2024 — дек 2026, проект сдан) · Flutter в Iberoamericana (ноя 2024 — 2026).
+
+Мобильное приложение SIPRO PONAL (бета): https://play.google.com/store/apps/details?id=com.policia.sipro.appmovil
 
 Языки: испанский (родной), английский (A2), русский (B1).
